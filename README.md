@@ -319,7 +319,7 @@ Follow these steps to run the project locally.
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/django-authentication-starter.git
+git clone https://github.com/szofficiall/Django-Authentication-Starter-Production-Ready-User-Registration-Login-System.git
 ```
 
 Move into the project directory:
